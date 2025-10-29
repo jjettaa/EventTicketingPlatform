@@ -1,0 +1,240 @@
+/* src/components/Checkout/Checkout.module.css */
+
+/* === Base container === */
+.container {
+  text-align: left;
+  background: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  width: 480px;
+  margin: 40px auto;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #6b21a8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.eventTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 6px 0 0 0;
+  color: #222;
+}
+
+.eventDate {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 16px;
+}
+
+.section {
+  margin-bottom: 16px;
+}
+
+.seatRow {
+  background: #f8f6ff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.price {
+  font-weight: 600;
+  color: #6b21a8;
+}
+
+.summary {
+  border-top: 1px solid #eee;
+  margin-top: 14px;
+  padding-top: 14px;
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 700;
+  color: #6b21a8;
+}
+
+.checkoutButton {
+  width: 100%;
+  background: linear-gradient(90deg, #9333ea, #7c3aed);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+  margin-bottom: 10px;
+}
+
+.checkoutButton:hover {
+  background: linear-gradient(90deg, #7c3aed, #6b21a8);
+}
+
+.backButton {
+  width: 100%;
+  background: #eee;
+  color: #888;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* === Modal Overlay === */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30, 0, 60, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* === Modal Box === */
+/* === Modal Box (refined symmetry version) === */
+.modal {
+  background: #fff;
+  border-radius: 18px;
+  padding: 28px 32px;
+  width: 420px; /* reduced for symmetry */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  text-align: center; /* center inner layout */
+  animation: fadeIn 0.25s ease;
+  position: relative;
+}
+
+.modal h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d005b;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.modal p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* === Form fields === */
+.formGroup {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+label {
+  align-self: flex-start;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 90%; /* reduced width for better symmetry */
+  padding: 10px 12px;
+  border: 2px solid #e5e0fa;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.25s ease;
+  background-color: #fff;
+}
+
+input:focus,
+select:focus {
+  border-color: #9333ea;
+  box-shadow: 0 0 0 2px rgba(147, 51, 234, 0.1);
+  outline: none;
+}
+
+/* === Buttons section === */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.cancelBtn,
+.confirmBtn {
+  width: 42%;
+  border-radius: 10px;
+  padding: 10px 0;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancelBtn {
+  background: #f3f3f3;
+  color: #555;
+  border: none;
+  transition: 0.2s;
+}
+
+.cancelBtn:hover {
+  background: #e5e5e5;
+}
+
+.confirmBtn {
+  background: linear-gradient(90deg, #9333ea, #7c3aed);
+  color: white;
+  border: none;
+  transition: background 0.25s ease;
+}
+
+.confirmBtn:hover {
+  background: linear-gradient(90deg, #7c3aed, #6b21a8);
+}
+
+/* === Note text === */
+.note {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  margin-top: 18px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
